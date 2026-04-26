@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KHPAL MALL</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="mainHeader">
+    <div class="header-inner">
+      <div class="logo-area">
+        <div class="logo-icon">
+          <svg width="38" height="38" viewBox="0 0 38 38" fill="none">
+            <rect width="38" height="38" rx="8" fill="#111"/>
+            <path d="M8 14h22M8 19h22M8 24h22" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="19" cy="10" r="3" fill="#fff"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="brand-name" id="brandName">KHPAL</span>
+          <span class="brand-sub">MALL</span>
+        </div>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <div class="nav-dropdown">
+          <a href="#store" class="nav-link dropdown-trigger">STORE <i class="fa fa-chevron-down"></i></a>
+          <div class="dropdown-menu" id="categoryDropdown">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn">
+          <i class="fa fa-shopping-cart"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap" id="tickerWrap">
+    <div class="ticker-label">📢 ANNOUNCEMENT</div>
+    <div class="ticker-inner">
+      <div class="ticker-text" id="tickerText">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to</p>
+      <h1 class="hero-title">KHPAL<span>MALL</span></h1>
+      <p class="hero-desc">Your one-stop destination for fresh groceries, cold drinks, ice cream & more — quality you can trust, prices you'll love.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-primary">Shop Now</a>
+        <a href="#about" class="btn-outline">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Fresh & Quality</p>
+        <h2 class="section-title">Our Products</h2>
+        <div class="section-line"></div>
+      </div>
+      <!-- Filter Bar -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-cat="all">All</button>
+        <!-- Populated by JS -->
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES SECTION -->
+  <section class="section section-dark" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Browse By</p>
+        <h2 class="section-title">Categories</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS SECTION -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Latest From Us</p>
+        <h2 class="section-title">News & Updates</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section section-dark" id="about">
+    <div class="container about-container">
+      <div class="about-text">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2 class="section-title">About KHPAL<br/>MALL</h2>
+        <div class="section-line"></div>
+        <p>Al Mahran Mega Mart is your trusted neighborhood superstore, offering a wide range of fresh produce, groceries, beverages, and daily essentials. We pride ourselves on quality, affordability, and exceptional customer service.</p>
+        <p>From fresh vegetables to premium ice cream, cold drinks to household items — everything you need is right here under one roof.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Products</span></div>
+          <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Categories</span></div>
+          <div class="stat"><span class="stat-num">1000+</span><span class="stat-label">Customers</span></div>
+        </div>
+      </div>
+      <div class="about-image">
+        <div class="about-img-frame">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2HBdfW0Dd7fYobQ_3gcSsvIoT8Xtui6dWSg&s" alt="KHPAL MALL"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" id="contact">
+    <div class="container contact-container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fa fa-map-marker-alt"></i>
+            <div><strong>Location</strong><p id="footerLocation">DARGAI BAZAR</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-clock"></i>
+            <div><strong>Hours</strong><p id="footerHours">Open: 8:00 AM — 11:00 PM (Daily)</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-phone"></i>
+            <div><strong>WhatsApp</strong><p>+923349173548</p></div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="submitContact(event)">
+          <input type="text" placeholder="Your Name" required/>
+          <input type="tel" placeholder="Phone Number" required/>
+          <textarea placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-text">
+          <span class="brand-name">KHPAL</span>
+          <span class="brand-sub">MALL</span>
+        </div>
+        <p class="footer-tagline">Quality. Freshness. Trust.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="X/Twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-info">
+        <h4>Visit Us</h4>
+        <p><i class="fa fa-map-marker-alt"></i> Main Bazaar, Al Mahran Road, City</p>
+        <p><i class="fa fa-clock"></i> Open: 8:00 AM – 11:00 PM</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#news">News</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Al Mahran Mega Mart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="closeCart"><i class="fa fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total:</span><strong id="cartTotal">Rs. 0</strong></div>
+      <a href="#" class="btn-primary cart-checkout" id="cartWhatsapp">Order via WhatsApp <i class="fab fa-whatsapp"></i></a>
+    </div>
+  </aside>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="product-modal" id="productModal">
+      <button class="modal-close" id="modalClose"><i class="fa fa-times"></i></button>
+      <div class="modal-gallery" id="modalGallery"></div>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+  </div>
+
+  <!-- VIDEO MODAL -->
+  <div class="modal-overlay" id="videoOverlay">
+    <div class="video-modal" id="videoModal">
+      <button class="modal-close" id="videoClose"><i class="fa fa-times"></i></button>
+      <div id="videoContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
